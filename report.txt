@@ -1,0 +1,15 @@
+=== LAPORAN FILE SYSTEM ===
+Tanggal: Sun Nov  9 02:45:01 PM WITA 2025
+
+Jumlah total file:
+23
+
+Ukuran total direktori (dalam KB):
+112 KB
+
+Rincian setiap folder:
+8.0K	/home/mulyakib/project/archives
+48K	/home/mulyakib/project/documents
+24K	/home/mulyakib/project/images
+24K	/home/mulyakib/project/logs
+4.0K	/home/mulyakib/project/report.txt
